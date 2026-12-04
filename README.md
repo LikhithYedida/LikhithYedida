@@ -1,103 +1,107 @@
-# Likhith Yedida
+# Hi, I'm Likhith 👋
 
-**Data Analyst (5+ years) · Business Intelligence · Analytics Engineering**
+**Data Analyst · Business Intelligence · Analytics Engineering**
 
 [Portfolio](https://likhithyedidaportfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/likhithyedida/) · [Email](mailto:yedidalikhith@gmail.com)
 
-Data Analyst with 5+ years across financial, legal and hospitality data, from portfolio reporting at Citi and Synchrony to case analytics at a personal injury law firm. I build the SQL, pipelines and dashboards that leadership relies on, and I build end-to-end analytics projects on real-world data across legal operations, healthcare, banking, vehicle safety, emergency response and labor markets, with a consistent focus on data quality so the numbers hold up in the room.
+I'm a data analyst who likes digging into messy data until the numbers make sense. Over the last 5+ years I've worked with financial data at Citi and Synchrony, hospitality data at Marriott, and case data at a personal injury law firm. Most of my work comes down to writing the SQL, building the pipelines, and making dashboards that leadership actually trusts.
 
-**Open to Data Analyst, BI Analyst and Analytics Engineering roles.**
+Outside of work, I build projects on real public data: crash records, labor statistics, consumer complaints, disaster alerts, vehicle safety data. Most of them are live, so you can click around.
+
+**I'm open to Data Analyst, BI Analyst and Analytics Engineering roles.** If you're hiring or just want to talk data, reach out anytime.
 
 ---
 
-## Impact at a glance
+## A few numbers I'm proud of
 
 | | |
 |---|---|
-| **22** | Leadership dashboards with data-quality checks and automated refreshes |
-| **15+** | Case-management reports written in SQL for Sigma Computing |
-| **3,000+** | Duplicate and null records flagged before they reached reporting |
+| **22** | Leadership dashboards, with data-quality checks and automatic refreshes |
+| **15+** | Case-management reports I wrote in SQL for Sigma Computing |
+| **3,000+** | Duplicate and missing records caught before they reached a report |
 | **7** | End-to-end analytics projects, 4 of them live |
 
-## Experience
+---
+
+## Where I've worked
 
 **Personal Injury Data Analyst · Postman Law** · Feb 2026 – Sep 2026 · Remote
-- Developed SQL for 15+ key case-management reports in Sigma Computing, with data validation built in
-- Built 22 dashboards in Sigma Computing and Salesforce (Litify) with data-quality checks, governance principles and automated refreshes, giving leadership visibility into case progress and task completion
-- Profiled datasets with Python and pandas to identify 3,000+ duplicate and null records, streamlining data quality for reporting automation
+- Wrote the SQL behind 15+ case-management reports in Sigma, with validation built in
+- Built 22 dashboards in Sigma and Salesforce (Litify) so leadership could see case progress and task completion at a glance
+- Used Python and pandas to find 3,000+ duplicate and null records, which made reporting automation possible
 
 `SQL` `Sigma Computing` `Salesforce (Litify)` `Python` `pandas` `Excel`
 
 **Data Analyst · Synchrony Financial** · Jul 2024 – Jan 2026 · Remote
-- Designed and maintained 10+ Power BI portfolio dashboards on SQL data models for cross-functional stakeholders in consumer finance
-- Improved data refresh efficiency by 20% with Power Query and DAX transformations
+- Built and maintained 10+ Power BI portfolio dashboards on SQL data models for teams across consumer finance
+- Made data refreshes 20% faster with Power Query and DAX
 - Automated data-quality checks in Python, cutting manual validation time by 35%
-- Documentation and metadata work cut support queries by 30%
+- Wrote documentation that cut support questions by 30%
 
 `Power BI` `DAX` `Power Query` `SQL` `Python` `Excel` `Jira` `Git`
 
 **Data Analyst · Citicorp Credit Services** · Jul 2021 – Jul 2023 · Remote
-- Improved query performance by 35% on SQL Server and Azure Synapse for a high-volume transactional credit platform
-- Sped up data refresh cycles by 40% by managing Azure Data Factory and Databricks pipelines
-- Delivered 25% faster insight generation with DAX-driven Power BI models
-- Forecast payment behavior with scikit-learn regression, and cut release errors by 30% with CI/CD
+- Tuned queries on SQL Server and Azure Synapse for a high-volume credit platform, improving performance by 35%
+- Managed Azure Data Factory and Databricks pipelines, speeding up refresh cycles by 40%
+- Built DAX-driven Power BI models that got insights to stakeholders 25% faster
+- Forecast payment behavior with scikit-learn regression, and helped cut release errors by 30% with CI/CD
 
 `SQL Server` `Azure Synapse` `Azure Data Factory` `Databricks` `Power BI` `Tableau` `Python` `Jenkins`
 
 **Data Analyst · Marriott International** · Jul 2020 – Jun 2021 · Telangana, India
-- Built Power BI occupancy dashboards across 50+ properties for regional leadership
-- Automated Excel reconciliations, reducing manual errors by 30% and speeding up month-end close
+- Built Power BI occupancy dashboards covering 50+ properties for regional leadership
+- Automated Excel reconciliations, cutting manual errors by 30% and speeding up month-end close
 - Created Tableau drill-downs for revenue and cancellation trends
 
 `SQL` `Power Query` `Power BI` `Tableau` `Excel`
 
 ---
 
-## Projects
+## Things I've built
 
 ### [PI Case Intake Forecasting & Growth Analytics](https://github.com/LikhithYedida/pi-intake-forecast) · [Live dashboard](https://lookerstudio.google.com/reporting/d4b3d152-2c36-40db-87b3-82bee2833d20/page/gaLAG)
-Can a law firm predict when and where case demand will rise, and plan around it? Models a simulated 12-office personal injury firm on public FARS crash, weather and population data, connecting market demand, intake forecasts, staffing capacity, marketing economics and office performance. The data overturned the expected winter peak for Michigan and Ohio auto cases: the stronger peak is in summer. Validation checks and documented limitations are built into the pipeline.
+Can a law firm see a busy season coming and staff up in time? I modeled a 12-office personal injury firm using public crash, weather and population data. The surprise: for Michigan and Ohio auto cases, the real peak is summer, not winter.
 `Python` `SQL` `BigQuery` `Looker Studio` `pandas` `statsmodels`
 
 ### [AI Occupational Displacement Tracker](https://github.com/LikhithYedida/job-displacement-tracker) · [Live app](https://ai-job-displacement-tracker.streamlit.app/)
-Tests whether AI-exposed occupations are actually shrinking, using BLS employment data for 861 occupations (2020–2025) and two independent AI-exposure research measures. A stepwise regression shows the apparent effect disappears once sector is controlled for. Includes a 3-year forecast, a career-pivot matcher and a workforce risk simulator with PDF export.
+Is AI actually shrinking jobs? I looked at BLS data for 861 occupations from 2020 to 2025. Once you control for sector, the effect mostly disappears. The app also has a 3-year forecast, a career-pivot matcher and a workforce risk simulator.
 `Python` `pandas` `statsmodels` `SciPy` `Plotly` `Streamlit` `sentence-transformers`
 
 ### [AutoPulse](https://github.com/LikhithYedida/autopulse) · [Live app](https://autopulse-3oik.onrender.com/)
-Turns a VIN into an evidence-grounded vehicle safety report from four NHTSA data sources: VIN decoding, complaints, recalls and crash ratings. Includes explainable entity resolution and an AI analyst that never treats missing evidence as zero.
+Type in a VIN and get a vehicle safety report built from four NHTSA sources: VIN decoding, complaints, recalls and crash ratings. The AI analyst is careful to never treat missing data as "zero problems."
 `Python` `FastAPI` `PostgreSQL` `RapidFuzz` `Anthropic API` `Render`
 
 ### [CrisisOps](https://crisisops-web-607779483839.us-central1.run.app/) · Live app
-Live U.S. disaster monitoring that ranks every affected county into five priority tiers using National Weather Service alerts, population exposure, disaster history and CDC social vulnerability.
+Live U.S. disaster monitoring. It ranks every affected county into five priority tiers using National Weather Service alerts, population, disaster history and CDC social vulnerability data.
 `Google Cloud Run` `NWS API` `FEMA` `CDC SVI` `Geospatial analysis`
 
 ### [Healthcare Analytics Command Center](https://github.com/LikhithYedida/healthcare-analytics-platform)
-An end-to-end Azure lakehouse: Data Factory ingestion into a Bronze → Silver → Gold Databricks pipeline with built-in data-quality validation, feeding a six-page Tableau command center tracking 4,435 encounters, $14.6M in claim costs and a 15.69% 30-day readmission rate.
+A full Azure lakehouse: Data Factory pulls the data into a Bronze → Silver → Gold Databricks pipeline with quality checks at each step. It feeds a six-page Tableau dashboard tracking 4,435 encounters, $14.6M in claim costs and a 15.69% 30-day readmission rate.
 `Azure Data Factory` `ADLS Gen2` `Databricks` `PySpark` `Delta Lake` `Tableau`
 
 ### [Consumer Complaint Risk & Response Intelligence](https://github.com/LikhithYedida/banking-risk-intelligence)
-50,000 CFPB consumer complaints ingested with Python into PostgreSQL, modeled in dbt into 7 analytics marts covered by 7 reconciliation tests, enriched with NLP topic modeling and sentiment, and reported in a four-page Power BI risk dashboard with a composite company risk score.
+50,000 CFPB complaints loaded into PostgreSQL, modeled in dbt into 7 analytics marts with reconciliation tests, enriched with NLP topic modeling and sentiment, and reported in a Power BI dashboard with a risk score for each company.
 `Python` `PostgreSQL` `dbt` `scikit-learn` `NLP` `Power BI` `DAX`
 
 ### [Credit Card Fraud Analytics](https://github.com/LikhithYedida/creditcard_fraud_analytics)
-SQL data-quality checks, Logistic Regression and Random Forest fraud models evaluated on ROC-AUC, precision and recall, a scoring script for new transactions, and a Tableau dashboard of fraud patterns.
+SQL data-quality checks, then Logistic Regression and Random Forest models compared on ROC-AUC, precision and recall. Includes a script to score new transactions and a Tableau dashboard of fraud patterns.
 `SQL` `Python` `scikit-learn` `Tableau`
 
-## Earlier work
+### Earlier projects
 
-| Project | Summary | Stack |
+| Project | What it does | Stack |
 |---|---|---|
-| [Retail Supply Chain Optimization](https://github.com/LikhithYedida/retail_supplychain_optimization) | Prophet demand forecasting with safety stock, reorder point, EOQ and inventory-risk KPIs | Python, Prophet, SQL, Looker Studio |
-| [Marketing & Customer Segment Performance](https://github.com/LikhithYedida/marketing_analytics_AB_testing) | Revenue, acquisition cost, engagement and ROI by segment and channel, with budget recommendations | Excel, Google Sheets, pivot tables |
+| [Retail Supply Chain Optimization](https://github.com/LikhithYedida/retail_supplychain_optimization) | Demand forecasting with Prophet, plus safety stock, reorder points and inventory risk | Python, Prophet, SQL, Looker Studio |
+| [Marketing & Customer Segment Performance](https://github.com/LikhithYedida/marketing_analytics_AB_testing) | Revenue, acquisition cost and ROI by segment and channel, with budget recommendations | Excel, Google Sheets |
 
 ---
 
-## Toolkit
+## Tools I use
 
 **BI & visualization:** Power BI (DAX, Power Query) · Tableau · Sigma Computing · Looker Studio · Amazon QuickSight · Excel
 **SQL & warehousing:** SQL Server · PostgreSQL · Oracle · Amazon Redshift · Athena · BigQuery · Azure Synapse · Databricks SQL
 **Data engineering:** Azure Data Factory · Databricks · PySpark · Delta Lake · dbt · AWS Glue · AWS Lambda · Talend
-**Python & statistics:** pandas · NumPy · scikit-learn · statsmodels · SciPy · R · regression · forecasting · segmentation · NLP
+**Python & stats:** pandas · NumPy · scikit-learn · statsmodels · SciPy · R · regression · forecasting · segmentation · NLP
 **Delivery:** Git · Jenkins · CI/CD · Jira · Confluence · Salesforce (Litify)
 
 ## Education & certifications
@@ -105,3 +109,7 @@ SQL data-quality checks, Logistic Regression and Random Forest fraud models eval
 - **M.S. Computer Science**, University of New Haven
 - **B.Tech, Computer Science & Engineering (Specialization in AI)**, K L University
 - AWS Certified Developer – Associate · AWS Certified Cloud Practitioner · Microsoft Azure Fundamentals · BI Analysis
+
+---
+
+Thanks for stopping by! If something here catches your eye, I'd love to hear from you. 🙂
