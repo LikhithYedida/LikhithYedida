@@ -4,7 +4,7 @@
 
 [Portfolio](https://likhithyedidaportfolio.netlify.app) · [LinkedIn](https://www.linkedin.com/in/likhithyedida/) · [Email](mailto:yedidalikhith@gmail.com)
 
-I'm a data analyst who likes digging into messy data until the numbers make sense. Over the last 5+ years I've worked with financial data at Citi and Synchrony, hospitality data at Marriott, and case data at a personal injury law firm. Most of my work comes down to writing the SQL, building the pipelines, and making dashboards that leadership actually trusts.
+I'm a data analyst who likes digging into messy data until the numbers make sense. Most recently I handled case analytics at a personal injury law firm, writing the SQL reports and building the dashboards leadership checked every week. I have a Master's in Computer Science from the University of New Haven.
 
 Outside of work, I build projects on real public data: crash records, labor statistics, consumer complaints, disaster alerts, vehicle safety data. Most of them are live, so you can click around.
 
@@ -31,29 +31,6 @@ Outside of work, I build projects on real public data: crash records, labor stat
 - Used Python and pandas to find 3,000+ duplicate and null records, which made reporting automation possible
 
 `SQL` `Sigma Computing` `Salesforce (Litify)` `Python` `pandas` `Excel`
-
-**Data Analyst · Synchrony Financial** · Jul 2024 – Jan 2026 · Remote
-- Built and maintained 10+ Power BI portfolio dashboards on SQL data models for teams across consumer finance
-- Made data refreshes 20% faster with Power Query and DAX
-- Automated data-quality checks in Python, cutting manual validation time by 35%
-- Wrote documentation that cut support questions by 30%
-
-`Power BI` `DAX` `Power Query` `SQL` `Python` `Excel` `Jira` `Git`
-
-**Data Analyst · Citicorp Credit Services** · Jul 2021 – Jul 2023 · Remote
-- Tuned queries on SQL Server and Azure Synapse for a high-volume credit platform, improving performance by 35%
-- Managed Azure Data Factory and Databricks pipelines, speeding up refresh cycles by 40%
-- Built DAX-driven Power BI models that got insights to stakeholders 25% faster
-- Forecast payment behavior with scikit-learn regression, and helped cut release errors by 30% with CI/CD
-
-`SQL Server` `Azure Synapse` `Azure Data Factory` `Databricks` `Power BI` `Tableau` `Python` `Jenkins`
-
-**Data Analyst · Marriott International** · Jul 2020 – Jun 2021 · Telangana, India
-- Built Power BI occupancy dashboards covering 50+ properties for regional leadership
-- Automated Excel reconciliations, cutting manual errors by 30% and speeding up month-end close
-- Created Tableau drill-downs for revenue and cancellation trends
-
-`SQL` `Power Query` `Power BI` `Tableau` `Excel`
 
 ---
 
